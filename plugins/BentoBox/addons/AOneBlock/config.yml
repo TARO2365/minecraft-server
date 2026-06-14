@@ -193,8 +193,8 @@ world:
     create-obsidian-platform: false
   # Mob white list - these mobs will NOT be removed when logging in or doing /island
   remove-mobs-whitelist:
-  - zombie_villager
   - enderman
+  - zombie_villager
   - wither
   # World flags. These are boolean settings for various flags for this world
   flags:

@@ -45,7 +45,7 @@
 
 ## ข้อมูลเซิร์ฟเวอร์
 - **แนว:** OneBlock + ไอเทม RPG โมเดล 3D
-- **ฐาน:** Paper **1.21.11 (build 130)** — `paper-1.21.11-130.jar` / Minecraft 1.21.5+ / Java 21
+- **ฐาน:** Paper **1.21.11 (build 130)** — `paper-1.21.11-130.jar` / Minecraft 1.21.5+ / **Java 24** (ติดตั้งจริง: JDK 24; Paper ต้องการ 21+)
 - **ปลั๊กอินหลัก:** BentoBox **3.14.2** + AOneBlock **1.23.0** (addon)
 - **ติดตั้งแล้วตอนนี้** (ดู `plugins/`):
   - *OneBlock/เกาะ:* BentoBox 3.14.2 + addons (AOneBlock 1.23.0, Level, Limits, Challenges, Warps, Border, Bank, Biomes, Chat, ControlPanel, Greenhouses, IslandFly, Likes, MagicCobblestoneGenerator, CheckMeOut, FarmersDance)
@@ -66,7 +66,9 @@
 - `docs/` — คู่มือภาษาไทยที่ docs-thai เขียนไว้ *(ยังไม่มี — สร้างเมื่อเริ่มเขียนคู่มือ)*
 
 ## ข้อควรระวังเฉพาะโปรเจกต์
-- BentoBox ควร 3.15.0+, AOneBlock ต้อง MC 1.21.5+ และ Java 21 (เซิร์ฟเวอร์นี้ 1.21.11 ✓)
+- BentoBox ควร 3.15.0+, AOneBlock ต้อง MC 1.21.5+ และ Java 21+ (เซิร์ฟเวอร์นี้ 1.21.11 + JDK 24 ✓)
+- **บูตจริง ~27-30 วิ** (BentoBox ดึงข้อมูล contributor จาก GitHub ตอนเปิด → ช้าขึ้นนิดหน่อย ปกติ)
+- locale ภาษาเช็ก `cs.yml` ของ Chat addon มี ERROR YAML ติดมาจาก jar (บั๊ก upstream) — **ไม่กระทบการรัน** แก้ที่ดิสก์ไม่หาย ต้องอัปเดต addon ถึงจะหมด
 - **ถ้าจะติดตั้ง ItemsAdder + MMOItems:** บล็อกตีกัน → ปิด REAL blocks (mushroom) ใน `config.yml` ของ ItemsAdder
 
 ## คำสั่งที่ใช้บ่อย
