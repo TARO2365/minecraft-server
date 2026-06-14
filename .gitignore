@@ -30,6 +30,13 @@ spawn/
 # cache ที่ Paper รีแมปปลั๊กอิน (สร้างใหม่อัตโนมัติ ใหญ่มาก)
 plugins/.paper-remapped/
 
+# ข้อมูล runtime/ผู้เล่นของปลั๊กอิน (regenerate ได้ ไม่ใช่ config — เปลี่ยนทุกครั้งที่เล่น)
+plugins/*/database/
+plugins/*/database_backup/
+plugins/*/userdata/
+*.mv.db
+*.db
+
 # OS / เครื่องมือ
 Thumbs.db
 .DS_Store
