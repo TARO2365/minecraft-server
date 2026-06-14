@@ -1,0 +1,33 @@
+{
+  "primaries": [],
+  "deleted": false,
+  "deletable": false,
+  "uniqueId": "AOneBlockb3752c5d-7325-4766-8a5d-593c7ca40fe8",
+  "center": [
+    "oneblock_world",
+    0.0,
+    80.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "range": 400,
+  "protectionRange": 50,
+  "bonusRanges": [],
+  "maxEverProtectionRange": 50,
+  "world": "oneblock_world",
+  "gameMode": "AOneBlock",
+  "createdDate": 1776613443746,
+  "updatedDate": 1776613443746,
+  "owner": "504591de-1513-45dc-8b11-41d08cbcc32d",
+  "members": {
+    "504591de-1513-45dc-8b11-41d08cbcc32d": 1000
+  },
+  "spawn": false,
+  "purgeProtected": false,
+  "flags": {},
+  "history": [],
+  "spawnPoint": {},
+  "doNotLoad": false,
+  "cooldowns": {}
+}

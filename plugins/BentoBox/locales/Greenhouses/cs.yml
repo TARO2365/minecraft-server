@@ -1,0 +1,185 @@
+# ##########################################################################################
+# This is a YML file. Be careful when editing. Check your edits in a YAML checker like    #
+# the one at http://yaml-online-parser.appspot.com                                        #
+# If this file is deleted, then it will be recreate at the next reload.                   #
+#                                                                                         #
+# Translation by: CZghost                                                                 #
+# ##########################################################################################
+protection:
+  flags:
+    GREENHOUSE:
+      name: Skleníky
+      description: "&bPřepnout, kdo může\n&bovládat skleníky  \n"
+greenhouses:
+  general:
+    greenhouses: Skleníky
+  
+  errors:
+    move: Nejdříve se přesuň do skleníku, který vlastníš.
+    no-rank: '&cNa toto nemáš hodnost.'
+    notyours: Toto není tvůj skleník!
+    not-inside: '&cNejsi ve skleníku!'
+    tooexpensive: Nemůžeš si dovolit [price]
+    alreadyexists: Skleník již existuje!
+    norecipe: Nelze vytvořit skleník!
+  
+  event:
+    broke: Zničil jsi tento skleník! Vracím biom zpět na [biome]!
+    entering: Vcházíš do skleníku [biome]
+    leaving: Odcházíš ze skleníku [biome]
+  
+  recipe:
+    blockscolor: '&f'
+    title: '[Recept [biome]]'
+    watermustbe: Voda > [coverage]% povrchu podlahy.
+    icemustbe: Ledové bloky > [coverage]% povrchu podlahy.
+    lavamustbe: Láva > [coverage]% povrchu podlahy.
+    minimumblockstitle: '[Minimum bloků vyžadováno]'
+    nootherblocks: Žádné další bloky již nejsou vyžadovány.
+    missing: Skleník chybí
+  
+  commands:
+    user:
+      description: Otevře GUI pro výběr skleníku
+      remove:
+        description: Odstraní skleník, ve kterém stojíš, pokud jsi jeho vlastník
+      make:
+        description: Pokusit se vytvořit skleník
+        parameters: <recept>
+        error:
+          already: '&cZde již skleník existuje!'
+          FAIL_BAD_ROOF_BLOCKS: '&cStřecha obsahuje nepovolené bloky!'
+          FAIL_BAD_WALL_BLOCKS: '&cStěna obsahuje nepovolené bloky!'
+          FAIL_BELOW: '&cMusíš být uvnitř skleníku, abys ho mohl zkusit vytvořit'
+          FAIL_BLOCKS_ABOVE: '&cNad skleníkem nesmí být žádné bloky! Červené skleněné
+            bloky by měly ukázat problematické bloky.'
+          FAIL_HOLE_IN_ROOF: |
+            &cVe střeše je díra nebo není rovná!
+            &cČervené skleněné bloky by měly ukázat problém.
+            &cUjisti se, že jsi uvnitř skleníku, abys ho mohl vytvořit.
+          FAIL_HOLE_IN_WALL: '&cVestěně je díra!'
+          FAIL_NO_ROOF: '&cZdá se, že zde není střecha! Ujisti se, že jsi uvnitř skleníku,
+            abys ho mohl vytvořit.'
+          FAIL_TOO_MANY_DOORS: '&cVe skleníku nemůžeš mít více než 4 dveře!'
+          FAIL_TOO_MANY_HOPPERS: '&cVestěnách nebo střeše je povolen pouze jeden násypník
+            (hopper).'
+          FAIL_UNEVEN_WALLS: '&cStěny jsou nerovnoměrné. Červené skleněné bloky by
+            měly ukázat problematické bloky.'
+          FAIL_INSUFFICIENT_ICE: '&cNedostatek ledu k vytvoření tohoto receptu'
+          FAIL_INSUFFICIENT_LAVA: '&cNedostatek lávy k vytvoření tohoto receptu'
+          FAIL_INSUFFICIENT_WATER: '&cNedostatek vody k vytvoření tohoto receptu'
+          FAIL_NO_ICE: '&cK vytvoření tohoto receptu je vyžadován led'
+          FAIL_NO_LAVA: '&cK vytvoření tohoto receptu je vyžadována láva'
+          FAIL_NO_WATER: '&cK vytvoření tohoto receptu je vyžadována voda'
+          FAIL_NO_RECIPE_FOUND: '&cNebyl nalezen žádný recept, který by odpovídal
+            tomuto skleníku'
+          FAIL_INSUFFICIENT_BLOCKS: '&cK vytvoření tohoto receptu je vyžadováno více
+            bloků!'
+          FAIL_OVERLAPPING: '&cSkleníky nemohou sdílet stěny, omlouváme se.'
+        success: '&2Úspěšně jsi vytvořil skleník s biomem [biome]! Biom se synchronizuje
+          při příštím teleportu nebo přihlášení.'
+        missing-blocks: '&cChybí [material] x [number]'
+        unknown-recipe: '&cNeznámý recept'
+        try-these: '&cZkus jeden z těchto:'
+        recipe-format: '&3[name]'
+      info:
+        title: '&a [Jak postavit skleník]'
+        instructions: |
+          &e Vyrob krabici ze skla se 4 stěnami a plochou skleněnou
+          &e střechou a přidej do stěn až &f 4 dveře.
+          &e Umísti &f 1 násypník (hopper) &e do stěny nebo střechy a přidej kbelíky s vodou,
+          &e abys automaticky vyráběl sníh a/nebo kostní moučku pro růst rostlin.
+          &e Podívej se na recepty biomů, jaké bloky musí být uvnitř skleníku,
+          &e aby byl úspěšně vytvořen.
+help:
+  help: nápověda
+  make: Pokusí se vytvořit skleník
+  remove: Odstraní skleník, ve kterém stojíš, pokud jsi vlastník
+  info: Jak vyrobit skleník
+  list: Seznam všech biomů skleníků, které lze vytvořit
+  recipe: Řekne ti, jak vyrobit daný biom skleníku
+  opengui: Otevře GUI skleníku
+
+list:
+  title: '[Recepty biomů skleníků]'
+  info: Použij /greenhouse recipe <číslo> k zobrazení podrobností o každém skleníku
+
+error:
+  greenhouseProtected: Skleník je chráněn
+  move: Nejdříve se přesuň do skleníku, který vlastníš.
+  notowner: K provedení této akce musíš být vlastníkem tohoto skleníku.
+  removing: Odstraňování skleníku!
+  notyours: Toto není tvůj skleník!
+  notinside: Nejsi ve skleníku!
+  tooexpensive: Nemůžeš si dovolit [price]
+  alreadyexists: Skleník již existuje!
+  norecipe: Nelze vytvořit skleník!
+
+messages:
+  enter: Vstupuješ do skleníku [owner], biom [biome]!
+  leave: Opouštíš skleník [owner].
+  youarein: Nyní jsi ve skleníku [owner], biom [biome]!
+  removed: Tento skleník již neexistuje...
+  removedmessage: Tvůj skleník [biome] již neexistuje!
+  ecolost: Tvůj skleník na [location] ztratil svůj ekosystém a byl odstraněn.
+
+info:
+  title: '&A[Jak postavit skleník]'
+  instructions: |
+    &E Vyrob krabici ze skla se 4 stěnami a plochou skleněnou
+    &E střechou a přidej do stěn až &F 4 dveře.
+    &E Umísti &F 1 násypník &E do stěny nebo střechy a přidej kbelíky s vodou,
+    &E abys automaticky vyráběl sníh a/nebo kostní moučku pro růst rostlin.
+    &E Podívej se na recepty biomů, jaké bloky musí být uvnitř skleníku,
+    &E aby byl úspěšně vytvořen.
+  info: '[Informace o skleníku]'
+  none: Žádné
+  nomore: '&4 Nemůžeš postavit žádné další skleníky!'
+  onemore: '&6 Můžeš postavit ještě jeden skleník.'
+  youcanbuild: '&A Můžeš postavit až [number] dalších skleníků!'
+  unlimited: '&A Můžeš postavit neomezený počet skleníků!'
+  welcome: '&B Vítej! Klikni zde pro instrukce'
+
+recipe:
+  blockscolor: '&f'
+  hint: Použij /greenhouse list k zobrazení seznamu čísel receptů!
+  wrongnumber: Číslo receptu musí být mezi 1 a [size]
+  title: '[Recept [biome]]'
+  nowater: Voda není povolena.
+  noice: Led není povolen.
+  nolava: Láva není povolena.
+  watermustbe: Voda > [coverage]% povrchu podlahy.
+  icemustbe: Ledové bloky > [coverage]% povrchu podlahy.
+  lavamustbe: Láva > [coverage]% povrchu podlahy.
+  minimumblockstitle: '[Minimum bloků vyžadováno]'
+  nootherblocks: Žádné další bloky již nejsou vyžadovány.
+  missing: Skleník chybí
+
+event:
+  broke: Zničil jsi tento skleník! Vracím biom zpět na [biome]!
+  fix: Oprav skleník a pak ho znovu vytvoř.
+  cannotplace: Nemůžeš položit bloky nad skleník!
+  pistonerror: Píst nemůže posunout bloky nad skleník!
+
+limits:
+  noneallowed: Nemáš oprávnění vytvářet žádné skleníky, takže jich bylo [number] smazáno.
+  limitedto: Máš oprávnění vytvořit jen [limit] skleníků, takže jich bylo [number]
+    smazáno.
+
+adminHelp:
+  reload: obnovit konfiguraci ze souboru.
+  info: poskytuje informace o skleníku, ve kterém se nacházíš
+
+reload:
+  configReloaded: Konfigurace byla znovu načtena ze souboru.
+
+admininfo:
+  error: Informace o skleníku jsou dostupné pouze ve hře
+  error2: Vstup do skleníku, abys viděl informace.
+  flags: '[Vlajky skleníku]'
+
+news:
+  headline: '[Novinky skleníků]'
+
+controlpanel:
+  title: '&ASkleníky'

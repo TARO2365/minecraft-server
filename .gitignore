@@ -1,0 +1,36 @@
+# ===== git สำหรับเซิร์ฟเวอร์ Minecraft =====
+# เป้าหมาย: เซฟ "การตั้งค่า/config" ไว้ย้อนกลับได้ ไม่เก็บไฟล์ใหญ่/ไฟล์ที่เปลี่ยนตลอด
+
+# Log & runtime
+logs/
+crash-reports/
+*.log
+*.log.gz
+session.lock
+usercache.json
+.console_history
+
+# ไฟล์ใหญ่ / แกนเซิร์ฟเวอร์ (โหลดใหม่ได้)
+libraries/
+cache/
+versions/
+*.jar
+*.jar.tmp
+
+# โลก (ไฟล์ไบนารี เปลี่ยนทุกครั้งที่เล่น — ไม่เหมาะกับ git)
+oneblock_world/
+oneblock_world_nether/
+oneblock_world_the_end/
+world/
+world_nether/
+world_the_end/
+spawn/
+*.mca
+
+# cache ที่ Paper รีแมปปลั๊กอิน (สร้างใหม่อัตโนมัติ ใหญ่มาก)
+plugins/.paper-remapped/
+
+# OS / เครื่องมือ
+Thumbs.db
+.DS_Store
+desktop.ini

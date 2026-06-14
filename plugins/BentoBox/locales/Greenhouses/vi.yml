@@ -1,0 +1,164 @@
+# ##########################################################################################
+# This is a YML file. Be careful when editing. Check your edits in a YAML checker like    #
+# the one at http://yaml-online-parser.appspot.com                                        #
+# If this file is deleted, then it will be recreate at the next reload.                   #
+# ##########################################################################################
+protection:
+  flags:
+    GREENHOUSE:
+      name: Nhà kính
+      description: |
+        &b Chỉnh cho ai có thể
+        &b điều khiển nhà kính
+greenhouses:
+  general:
+    greenhouses: Nhà kính
+  
+  errors:
+    move: Di chuyển đến nhà kính của bạn trước.
+    no-rank: '&c Bạn không có cấp bậc để làm điều đó.'
+    notyours: Đây không phải nhà kính của bạn!
+    not-inside: '&c Bạn không có ở trong nhà kính của bạn!'
+    tooexpensive: Bạn không có đủ [price]
+    alreadyexists: Nhà kính đã tồn tại!
+    norecipe: Không thể tạo nhà kính!
+  
+  event:
+    broke: Bạn đã đập nhà kính! Chuyển về [biome]!
+    entering: Đã vào nhà kính [biome]
+    leaving: Đã rời nhà kính [biome]
+  
+  recipe:
+    blockscolor: '&f'
+    title: '[Công thức [biome]]'
+    watermustbe: Nước > [coverage]% trong một khu vực.
+    icemustbe: Băng > [coverage]% trong một khu vực.
+    lavamustbe: Nham thạch > [coverage]% trong một khu vực.
+    minimumblockstitle: '[Cần số khối tối thiểu]'
+    nootherblocks: Không cần khối khác.
+    missing: Nhà kính đang bị thiếu
+  
+  commands:
+    user:
+      description: Mở giao diện chọn Nhà kính
+      remove:
+        description: Xóa nhà kính bạn đang đứng nếu bạn là chủ sở hữu
+      make:
+        description: Thử tạo một nhà kính
+        parameters: <recipe>
+        error:
+          already: '&cĐã có một nhà kính ở đây!'
+          FAIL_BAD_ROOF_BLOCKS: '&c Mái nhà chứa các khối không được phép!'
+          FAIL_BAD_WALL_BLOCKS: '&c Tường chứa các khối không được phép!'
+          FAIL_BELOW: '&c Bạn phải ở bên trong nhà kính để thử tạo nó'
+          FAIL_BLOCKS_ABOVE: '&c Không được có khối nào phía trên nhà kính! Các khối
+            kính đỏ sẽ hiển thị các khối gặp vấn đề.'
+          FAIL_HOLE_IN_ROOF: |
+            &c Có một lỗ hổng trên mái nhà hoặc nó không phẳng!
+            &c Các khối kính đỏ sẽ hiển thị vấn đề.
+            &c Đảm bảo bạn đang ở bên trong nhà kính để tạo nó.
+          FAIL_HOLE_IN_WALL: '&c Có một lỗ hổng trên tường!'
+          FAIL_NO_ROOF: '&c Dường như không có mái nhà! Đảm bảo bạn đang ở bên trong
+            nhà kính để tạo nó.'
+          FAIL_TOO_MANY_DOORS: '&c Bạn không thể có quá 4 cánh cửa trong nhà kính!'
+          FAIL_TOO_MANY_HOPPERS: '&c Chỉ cho phép một phễu trong tường hoặc mái nhà.'
+          FAIL_UNEVEN_WALLS: '&c Các bức tường không đều nhau. Các khối kính đỏ sẽ
+            hiển thị các khối gặp vấn đề.'
+          FAIL_INSUFFICIENT_ICE: '&c Không đủ băng để thực hiện công thức này'
+          FAIL_INSUFFICIENT_LAVA: '&c Không đủ nham thạch để thực hiện công thức này'
+          FAIL_INSUFFICIENT_WATER: '&c Không đủ nước để thực hiện công thức này'
+          FAIL_NO_ICE: '&c Cần có băng để thực hiện công thức này'
+          FAIL_NO_LAVA: '&c Cần có nham thạch để thực hiện công thức này'
+          FAIL_NO_WATER: '&c Cần có nước để thực hiện công thức này'
+          FAIL_NO_RECIPE_FOUND: '&c Không tìm thấy công thức nào phù hợp với nhà kính
+            này'
+          FAIL_INSUFFICIENT_BLOCKS: '&c Cần thêm các khối để thực hiện công thức này!'
+          FAIL_OVERLAPPING: '&c Rất tiếc, các nhà kính không thể dùng chung tường.'
+        success: '&2 Bạn đã tạo thành công nhà kính sinh thái [biome]! Hệ sinh thái
+          sẽ đồng bộ hóa ở lần dịch chuyển hoặc đăng nhập tiếp theo.'
+        missing-blocks: '&c Thiếu [material] x [number]'
+        unknown-recipe: '&c Công thức không xác định'
+        try-these: '&c Hãy thử một trong những cách sau:'
+        recipe-format: '&3[name]'
+      info:
+        title: '&a [Cách xây dựng nhà kính]'
+        instructions: |
+          &e Làm một chiếc hộp bằng kính với 4 bức tường và mái kính phẳng,
+          &e thêm tối đa &f 4 cánh cửa &e ở các bức tường.
+          &e Đặt &f 1 cái phễu &e vào tường hoặc mái nhà và thêm các xô nước.
+          &e để tạo tuyết và/hoặc bột xương giúp cây trồng tự động phát triển.
+          &e Kiểm tra các công thức sinh thái để biết những khối nào phải có bên trong
+          &e nhà kính để tạo thành công.
+      help:
+        help: trợ giúp
+        make: thử tạo một nhà kính
+        remove: xóa nhà kính bạn đang đứng nếu bạn sở hữu nó
+        list: liệt kê các công thức nhà kính
+
+messages:
+  enter: Bạn đã vào nhà kính [biome] của [owner]!
+  leave: Bạn đã rời khỏi nhà kính của [owner].
+  youarein: Bạn đang ở trong nhà kính [biome] của [owner]!
+  removed: Nhà kính này không còn tồn tại...
+  removedmessage: Nhà kính [biome] của bạn không còn nữa!
+  ecolost: Nhà kính tại [location] đã mất hệ sinh thái và đã bị xóa.
+
+info:
+  title: '&a [Cách xây dựng nhà kính]'
+  instructions: |
+    &e Làm một chiếc hộp bằng kính với 4 bức tường và mái kính phẳng,
+    &e thêm tối đa &f 4 cánh cửa &e ở các bức tường.
+    &e Đặt &f 1 cái phễu &e vào tường hoặc mái nhà và thêm các xô nước.
+    &e để tạo tuyết và/hoặc bột xương giúp cây trồng tự động phát triển.
+    &e Kiểm tra các công thức sinh thái để biết những khối nào phải có bên trong
+    &e nhà kính để tạo thành công.
+  info: '[Thông tin nhà kính]'
+  none: không có
+  nomore: '&4Bạn không thể xây thêm bất kỳ nhà kính nào nữa!'
+  onemore: '&6Bạn có thể xây thêm một nhà kính nữa.'
+  youcanbuild: '&aBạn có thể xây thêm tối đa [number] nhà kính!'
+  unlimited: '&aBạn có thể xây dựng số lượng nhà kính không giới hạn!'
+  welcome: '&bChào mừng! Nhấn vào đây để xem hướng dẫn'
+
+recipe:
+  blockscolor: '&f'
+  hint: Dùng /greenhouse list để xem số công thức!
+  wrongnumber: Số công thức phải từ 1 đến [size]
+  title: '[Công thức [biome]]'
+  nowater: Không cho phép có nước.
+  noice: Không cho phép có băng.
+  nolava: Không cho phép có nham thạch.
+  watermustbe: Nước > [coverage]% trong một khu vực.
+  icemustbe: Băng > [coverage]% trong một khu vực.
+  lavamustbe: Nham thạch > [coverage]% trong một khu vực.
+  minimumblockstitle: '[Cần số khối tối thiểu]'
+  nootherblocks: Không cần khối khác.
+  missing: Nhà kính đang bị thiếu
+
+event:
+  broke: Bạn đã đập nhà kính! Chuyển về [biome]!
+  fix: Sửa nhà kính và tạo lại.
+  cannotplace: Các khối không thể đặt trên nhà kính!
+  pistonerror: Pít tông không thể đẩy khối vào một nhà kính!
+
+limits:
+  noneallowed: Quyền không cho phép bạn nên [number] đã bị xóa.
+  limitedto: Quyền đã giới hạn bạn chỉ [limit] nhà kính nên [number] đã bị xóa.
+
+adminHelp:
+  reload: nạp lại các tùy chỉnh từ tệp.
+  info: xem các thông tin về nhà kính bạn đang đứng
+
+reload:
+  configReloaded: Cấu hình đã được nạp lại từ tệp.
+
+admininfo:
+  error: Thông tin nhà kính chỉ có sẵn trong trò chơi
+  error2: Hãy vào trong một nhà kính để xem thông tin.
+  flags: '[Cờ nhà kính]'
+
+news:
+  headline: '[Tin tức nhà kính]'
+
+controlpanel:
+  title: '&aNhà kính'
